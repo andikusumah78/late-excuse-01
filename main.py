@@ -12,7 +12,9 @@ import os
 # The arc is the joke: he did everything right, arrived early,
 # closed his eyes for one minute in the car, and the minute won.
 # Dry, specific, and painfully human -- no traffic, no alarm clock,
-# just a man defeated by his own punctuality.
+# just a man defeated by his own punctuality. Revised after the
+# first local run: "forty minutes" spelled out reads slower and
+# sadder than "40 minutes", which is exactly the confession.
 EXCUSE = (
     "Sorry I'm late \u2014 I arrived early, closed my eyes in the "
     "car for one minute, and woke up forty minutes later."
